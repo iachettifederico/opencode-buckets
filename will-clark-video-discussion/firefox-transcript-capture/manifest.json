@@ -1,0 +1,14 @@
+{
+  "manifest_version": 2,
+  "name": "Local Transcript Capture",
+  "version": "0.1.0",
+  "description": "Local-only helper to capture virtualized transcript text from the active tab.",
+  "permissions": [
+    "activeTab",
+    "storage"
+  ],
+  "browser_action": {
+    "default_title": "Capture transcript",
+    "default_popup": "popup.html"
+  }
+}

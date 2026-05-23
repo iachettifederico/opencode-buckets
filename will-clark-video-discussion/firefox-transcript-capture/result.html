@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Captured Transcript</title>
+    <style>
+      body {
+        margin: 20px;
+        font: 14px system-ui, sans-serif;
+      }
+
+      textarea {
+        box-sizing: border-box;
+        width: 100%;
+        height: 70vh;
+        margin-top: 12px;
+        font: 13px ui-monospace, monospace;
+      }
+
+      button {
+        margin-right: 8px;
+        padding: 8px 12px;
+      }
+
+      #status {
+        margin-top: 8px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Captured Transcript</h1>
+    <button id="save">Save As Text File</button>
+    <button id="copy">Copy To Clipboard</button>
+    <div id="status">Loading...</div>
+    <textarea id="text" spellcheck="false"></textarea>
+    <script src="result.js"></script>
+  </body>
+</html>

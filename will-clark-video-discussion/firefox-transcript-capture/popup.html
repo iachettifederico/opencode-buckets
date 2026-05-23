@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Transcript Capture</title>
+    <style>
+      body {
+        box-sizing: border-box;
+        width: 320px;
+        margin: 0;
+        padding: 12px;
+        font: 13px system-ui, sans-serif;
+      }
+
+      button {
+        width: 100%;
+        margin-top: 8px;
+        padding: 8px;
+      }
+
+      label,
+      input {
+        display: block;
+        width: 100%;
+      }
+
+      input {
+        box-sizing: border-box;
+        margin-top: 4px;
+      }
+
+      #status {
+        margin-top: 10px;
+        white-space: pre-wrap;
+      }
+    </style>
+  </head>
+  <body>
+    <p>Open the transcript panel first, then run capture.</p>
+
+    <label>
+      Max scroll steps
+      <input id="steps" type="number" min="10" max="2000" value="500">
+    </label>
+
+    <label>
+      Delay per step, ms
+      <input id="delay" type="number" min="50" max="2000" value="250">
+    </label>
+
+    <button id="capture">Capture transcript panel</button>
+    <button id="stop">Stop</button>
+
+    <div id="status">Idle.</div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
