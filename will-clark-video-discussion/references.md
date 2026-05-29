@@ -33,7 +33,155 @@ This file collects public resources related to the Will Clark AI workflow worksh
 - [Claude Code Hooks](https://docs.anthropic.com/en/docs/claude-code/hooks)
   - Official source for deterministic workflow automation around tool use, prompts, subagents, compaction, and session lifecycle.
 
+## ChatGPT / OpenAI Equivalents
+
+- [OpenAI: Creating and editing GPTs](https://help.openai.com/en/articles/8554397-creating-a-gpt)
+  - ChatGPT-side equivalent to reusable assistants with instructions, knowledge files, tools, actions, and versioning.
+
+- [OpenAI: Projects in ChatGPT](https://help.openai.com/en/articles/10169521-using-projects-in-chatgpt)
+  - ChatGPT project workspaces with files, instructions, project memory, and team/project context.
+
+- [OpenAI: Memory FAQ](https://help.openai.com/en/articles/8590148-memory-faq)
+  - Explains saved memories, chat history reference, project-specific context, and privacy controls.
+
+- [OpenAI: Custom Instructions for ChatGPT](https://help.openai.com/en/articles/8096356-custom-instructions-for-chatgpt)
+  - Persistent user-level behavior shaping in ChatGPT.
+
+- [OpenAI: GPT Actions](https://platform.openai.com/docs/actions)
+  - Custom GPT tool/API integrations using REST APIs, auth, and OpenAPI schemas.
+
+- [OpenAI: Agents SDK](https://platform.openai.com/docs/guides/agents)
+  - OpenAI framework for agent workflows, orchestration, handoffs, tools, guardrails, approvals, state, and tracing.
+
+- [OpenAI: Agent definitions](https://platform.openai.com/docs/guides/agents/define-agents)
+  - Guidance for designing specialized agents with clear instructions, tools, outputs, and boundaries.
+
+- [OpenAI: Orchestration and handoffs](https://platform.openai.com/docs/guides/agents/orchestration)
+  - Relevant to multi-agent delegation and specialist workflows.
+
+- [OpenAI: Guardrails and human review](https://platform.openai.com/docs/guides/agents/guardrails-approvals)
+  - Human-in-the-loop gates, tool approvals, and validation for safer agent workflows.
+
+- [OpenAI: Responses API tools](https://platform.openai.com/docs/guides/tools)
+  - Hosted and custom tools, including web search, file search, MCP, shell, computer use, and code interpreter.
+
+- [OpenAI: Function calling](https://platform.openai.com/docs/guides/function-calling)
+  - Foundation for structured custom tool design and deterministic API calls.
+
+- [OpenAI: Skills in the Responses API](https://platform.openai.com/docs/guides/tools-skills)
+  - OpenAI equivalent to skill bundles using versioned `SKILL.md` resources.
+
+- [OpenAI Codex: Agent Skills](https://developers.openai.com/codex/skills)
+  - Direct Claude Code Skills analog for Codex CLI/IDE/app, including progressive disclosure and scoped skills.
+
+- [OpenAI Codex: Subagents](https://developers.openai.com/codex/subagents)
+  - Parallel specialist agents, custom agent configs, review/debug patterns.
+
+- [OpenAI Codex: AGENTS.md](https://developers.openai.com/codex/guides/agents-md)
+  - Persistent repo/global instruction mechanism for coding agents.
+
+- [OpenAI Codex: Workflows](https://developers.openai.com/codex/workflows)
+  - Practical coding-agent recipes for bug fixing, tests, UI iteration, review, and docs updates.
+
+- [OpenAI Codex: Prompting](https://developers.openai.com/codex/prompting)
+  - OpenAI-specific prompting guidance for coding agents with context, constraints, verification, and done criteria.
+
+- [OpenAI Codex: Best practices](https://developers.openai.com/codex/learn/best-practices)
+  - Workflow guidance for using Codex as an engineering teammate.
+
+- [OpenAI: Prompt engineering](https://platform.openai.com/docs/guides/prompt-engineering)
+  - General OpenAI prompt design guidance.
+
+- [OpenAI: Reasoning best practices](https://platform.openai.com/docs/guides/reasoning-best-practices)
+  - Relevant for task decomposition, instruction hierarchy, and verification with reasoning models.
+
+- [OpenAI: Conversation state](https://platform.openai.com/docs/guides/conversation-state)
+  - Context/state management for multi-turn API workflows.
+
+- [OpenAI: Compaction](https://platform.openai.com/docs/guides/compaction)
+  - OpenAI-specific context-window management for long-running agent sessions.
+
+- [OpenAI: Prompt caching](https://platform.openai.com/docs/guides/prompt-caching)
+  - Useful for reusable context blocks, agent instructions, cost, and latency optimization.
+
+- [OpenAI Cookbook: Agents](https://cookbook.openai.com/topic/agents)
+  - Practical examples for agent loops, tracing, tools, evals, and workflow improvement.
+
+- [OpenAI Cookbook: Codex](https://cookbook.openai.com/topic/codex)
+  - Concrete Codex coding-agent examples and repair/improvement workflows.
+
+- [GitHub: openai/skills](https://github.com/openai/skills)
+  - Official OpenAI example skill repository.
+
+## OpenCode Harness References
+
+- [OpenCode Docs](https://opencode.ai/docs/)
+  - Official entry point for install, `/init`, plan/build workflow, sharing, and customization.
+
+- [GitHub: anomalyco/opencode](https://github.com/anomalyco/opencode)
+  - Official source repo and source-of-truth behavior.
+
+- [OpenCode Config](https://opencode.ai/docs/config/)
+  - `opencode.json/jsonc`, config precedence, env vars, `OPENCODE_CONFIG`, and `OPENCODE_CONFIG_DIR`.
+
+- [OpenCode Config JSON Schema](https://opencode.ai/config.json)
+  - Machine-readable config validation/autocomplete.
+
+- [OpenCode Rules / AGENTS.md](https://opencode.ai/docs/rules/)
+  - Project/global `AGENTS.md`, `/init`, Claude compatibility, and instruction precedence.
+
+- [OpenCode Agents](https://opencode.ai/docs/agents/)
+  - Primary agents, subagents, built-ins, Markdown/JSON agent definitions, and task permissions.
+
+- [OpenCode Skills](https://opencode.ai/docs/skills/)
+  - `SKILL.md` discovery, frontmatter, naming rules, permissions, and per-agent overrides.
+
+- [OpenCode Commands](https://opencode.ai/docs/commands/)
+  - Custom slash commands, Markdown command files, arguments, shell output, file references, and subtask mode.
+
+- [OpenCode Permissions](https://opencode.ai/docs/permissions/)
+  - Safety model for allow/ask/deny, granular bash/edit/read rules, external directories, and agent overrides.
+
+- [OpenCode Tools](https://opencode.ai/docs/tools/)
+  - Built-in tool catalog and permission behavior.
+
+- [OpenCode Custom Tools](https://opencode.ai/docs/custom-tools/)
+  - Adding JS/TS tools under `.opencode/tools` or global config.
+
+- [OpenCode MCP Servers](https://opencode.ai/docs/mcp-servers/)
+  - Local/remote MCP config, OAuth, per-agent/global management, and examples.
+
+- [OpenCode Plugins](https://opencode.ai/docs/plugins/)
+  - Plugin loading, hooks, events, custom tool plugins, env protection, notifications, and compaction hooks.
+
+- [OpenCode CLI](https://opencode.ai/docs/cli/)
+  - Programmatic workflows such as `run`, `agent create`, `mcp`, `serve`, `github`, `plugin`, and `debug`.
+
+- [OpenCode GitHub Integration](https://opencode.ai/docs/github/)
+  - Agentic GitHub workflows for issues, PR comments, scheduled review/triage, and custom prompts.
+
+- [OpenCode repo `.opencode` examples](https://github.com/anomalyco/opencode/tree/dev/.opencode)
+  - Real-world examples for agents, commands, plugins, skills, tools, and themes.
+
+- [OpenCode repo AGENTS.md](https://github.com/anomalyco/opencode/blob/dev/AGENTS.md)
+  - Maintained example of project instructions, style rules, and verification guidance.
+
+- [OpenCode Ecosystem](https://opencode.ai/docs/ecosystem/)
+  - Official curated ecosystem list.
+
+- [Awesome OpenCode](https://github.com/awesome-opencode/awesome-opencode)
+  - Community discovery list for OpenCode plugins, agents, and workflow resources.
+
 ## Skills And Agent Architecture
+
+- [Anthropic PDF: The Complete Guide to Building Skills for Claude](https://resources.anthropic.com/hubfs/The-Complete-Guide-to-Building-Skill-for-Claude.pdf?hsLang=en)
+  - High-confidence match for the PDF Will mentioned around 42:30 about writing effective skills.
+
+- [Anthropic: Skill authoring best practices](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices)
+  - Official web docs for writing effective Skills.
+
+- [Anthropic: Agent Skills overview](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview)
+  - Official overview of Agent Skills and related concepts.
 
 - [Agent Skills](https://agentskills.io/)
   - Open standard behind portable `SKILL.md`-style skills across Claude Code, OpenCode, Cursor, Codex, Gemini CLI, and other agents.
@@ -98,7 +246,6 @@ This file collects public resources related to the Will Clark AI workflow worksh
 
 - A public page for the exact Will Clark workshop was not found.
 - A credible public `KRSPI` / "crispy" workflow source tied to Claude/AI coding was not found.
-- A credible public `Manni` source tied to Claude Code agents/skills was not found.
 - The exact `Type Beam` / `TypeBeam` Elixir chat demo project from the workshop was not found.
 
 ## Low-Confidence / Probably Not Exact Matches

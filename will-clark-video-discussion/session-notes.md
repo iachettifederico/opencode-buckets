@@ -52,7 +52,6 @@ Each stage produces durable artifacts and has a human review checkpoint. The mod
 - Claude `/clear` to reset context between stages.
 - Claude `/context` to inspect token/context usage and pollution from tools, prompts, memory, and skills.
 - Browser automation / Chrome connection for outside-in QA.
-- Manni for fake monorepos across multiple Git repos.
 - Ralph Loop for repeated PR/mergeability checks and outside-in debugging loops.
 
 ## Workflow Steps Observed
@@ -125,7 +124,6 @@ Each stage produces durable artifacts and has a human review checkpoint. The mod
 - Update prompts to prefer vertical slices and verification checkpoints.
 - Decide which artifacts belong in product repos versus docs/playbook repos.
 - Explore browser-based outside-in QA for acceptance criteria.
-- Investigate Manni or another approach for multi-repo context.
 
 ## Open Questions
 
